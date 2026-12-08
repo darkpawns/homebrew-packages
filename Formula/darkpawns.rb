@@ -57,6 +57,6 @@ class Darkpawns < Formula
   end
 
   test do
-    system "#{bin}/darkpawns", "version"
+    system "#{bin}/darkpawns", "--version"
   end
 end
