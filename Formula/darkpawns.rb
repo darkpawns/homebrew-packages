@@ -5,13 +5,13 @@
 class Darkpawns < Formula
   desc "Self-hostable Dark Pawns MUD server (portable launcher, DikuMUD lineage)."
   homepage "https://darkpawns.org"
-  version "1.0.2"
+  version "1.0.3"
   license "Nonstandard"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zax0rz/darkpawns/releases/download/v1.0.2/darkpawns_1.0.2_darwin_amd64.tar.gz"
-      sha256 "7aa101c5ee52e43270061d355463bf21a2621f93277bb79a5b57b4706ec5fcee"
+      url "https://github.com/zax0rz/darkpawns/releases/download/v1.0.3/darkpawns_1.0.3_darwin_amd64.tar.gz"
+      sha256 "f42c2e4aefcd20fab36f1a61a5393c773afda38d0e75a3231f279114c0a7f905"
 
       define_method(:install) do
         libexec.install Dir["*"]
@@ -19,8 +19,8 @@ class Darkpawns < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zax0rz/darkpawns/releases/download/v1.0.2/darkpawns_1.0.2_darwin_arm64.tar.gz"
-      sha256 "45bcaffc8100af0d48c4e4b25c2930ef6bbf7bb5949dbc3ba52023d15cdc99d1"
+      url "https://github.com/zax0rz/darkpawns/releases/download/v1.0.3/darkpawns_1.0.3_darwin_arm64.tar.gz"
+      sha256 "518f486b97df6ce8f48b0a660eb870ec9d02893a5c7d3122dbc7037d180725b9"
 
       define_method(:install) do
         libexec.install Dir["*"]
@@ -31,16 +31,16 @@ class Darkpawns < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zax0rz/darkpawns/releases/download/v1.0.2/darkpawns_1.0.2_linux_amd64.tar.gz"
-      sha256 "258312d1151455144921d47f27e4dfda1105f950f2c52a743333544547193243"
+      url "https://github.com/zax0rz/darkpawns/releases/download/v1.0.3/darkpawns_1.0.3_linux_amd64.tar.gz"
+      sha256 "742909612a583038d7123a5cb59ac60b8551356d34ba1e35e13b3ca902d3c25f"
       define_method(:install) do
         libexec.install Dir["*"]
         bin.install_symlink "#{libexec}/darkpawns"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zax0rz/darkpawns/releases/download/v1.0.2/darkpawns_1.0.2_linux_arm64.tar.gz"
-      sha256 "cb8fa2dce799f7df0f879e0d68fe7ce548e6fe3e4475d00b2a93ac1017ac157f"
+      url "https://github.com/zax0rz/darkpawns/releases/download/v1.0.3/darkpawns_1.0.3_linux_arm64.tar.gz"
+      sha256 "70b3cab77df9965f0fc835542b0ea4c6ac9c21dbdec9b2127d0b33cab130e908"
       define_method(:install) do
         libexec.install Dir["*"]
         bin.install_symlink "#{libexec}/darkpawns"
